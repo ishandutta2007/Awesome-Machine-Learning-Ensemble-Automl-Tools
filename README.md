@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Machine-Learning-Ensemble-Automl-Tools/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Machine-Learning-Ensemble-Automl-Tools?style=social" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Machine-Learning-Ensemble-Automl-Tools/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Machine-Learning-Ensemble-Automl-Tools?style=social" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Machine-Learning-Ensemble-Automl-Tools/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Machine-Learning-Ensemble-Automl-Tools?style=social" alt="GitHub Forks" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -64,7 +64,7 @@ The Automated Machine Learning (AutoML) market was valued at approximately $1.4B
 
 ## 🛠️ Open-Source Equivalents & Tools
 
-Free and open-source software (FOSS) AutoML engines, multi-layer stacking and blending toolkits, gradient boosting decision trees, neural architecture search libraries, and Bayesian hyperparameter optimizers. Each project is ranked by community GitHub stars.
+Free and open-source software (FOSS) AutoML engines, multi-layer stacking and blending toolkits, gradient boosting decision trees, neural architecture search libraries, and Bayesian hyperparameter optimizers. Each project is ranked by community GitHub_Stars.
 
 ### 🏆 Full-Featured AutoML & Multi-Layer Ensembling Frameworks
 
@@ -134,8 +134,8 @@ Contributions are warmly welcome! Whether you are maintaining a new open-source 
 
 1. Fork the repository.
 2. Create a descriptive feature branch (`git checkout -b add-my-framework`).
-3. Add your tool under the appropriate category along with its official GitHub link, live star badge, and a concise summary.
-4. Ensure items remain sorted in descending order by GitHub star count.
+3. Add your tool under the appropriate category along with its official GitHub link, live Stars_Badge, and a concise summary.
+4. Ensure items remain sorted in descending order by GitHub Stars_Count.
 5. Submit a Pull Request.
 
 ---
